@@ -48,7 +48,7 @@ jobs:
       # Other pending changesets: open or update the Version Packages PR. Nothing is published here.
       - id: changesets
         if: steps.auto.outputs.only != 'true'
-        uses: changesets/action@v2.1.2 # no moving v2 tag; the v2 branch is the dev head
+        uses: changesets/action@v2.2.0 # no moving v2 tag; the v2 branch is the dev head
 
       # Nothing pending (or just versioned above): publish with the npm CLI. Auth comes from npm
       # trusted publishing (OIDC via id-token), so no NPM_TOKEN secret is needed.
